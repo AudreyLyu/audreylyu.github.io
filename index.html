@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audrey Lyu: data science projects</title>
+<meta name="description" content="Projects by Audrey Lyu in data science, statistics and risk, each with code, a write-up and a video.">
+<meta property="og:title" content="Audrey Lyu: data science projects">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b6b61'/><path d='M7 22h18M9 17h11M11 12h6' stroke='white' stroke-width='3'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.work { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 22px 52px; align-items: center; }
+.work h2 { margin: 0 0 12px; } .work h2 a { color: var(--ink); text-decoration: none; } .work h2 a:hover { color: var(--accent); text-decoration: underline; }
+.work .links { margin-top: 18px; } .work .links a { padding: 7px 13px; font-size: 16px; }
+.work figure a { display: block; } .tools { color: var(--soft); font-size: 16px; margin: 0; }
+svg text { font-family: var(--sans); } 
+@media (max-width: 760px) { .work { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="bar" aria-label="Site"><div class="wrap">
+  <a class="home" href="./">Audrey Lyu</a>
+  <a href="https://github.com/AudreyLyu">GitHub</a><a href="https://www.linkedin.com/in/audrey-lyu">LinkedIn</a><a href="https://www.youtube.com/@AudreyLyu">YouTube</a>
+</div></nav>
+<main id="main">
+<header class="top"><div class="wrap">
+  <h1>I check what a number really measures before anyone acts on it</h1>
+  <p class="lede">I spent 11 years in corporate banking and risk management. I am now completing an M.S. in Data Science and Business Analytics at Wayne State University. Each project below comes with its code, a write-up and a video.</p>
+</div></header>
+<section><div class="wrap work">
+  <div><h2><a href="https://audreylyu.github.io/bls-wage-story/">Behind the Average</a></h2>
+  <p>Tech pays seventh-best of 19 U.S. industries if every county counts once, and best if every worker counts once. I built the data pipeline, a wage model tested on 626 unseen counties, and an interactive app.</p>
+  <p class="tools">Python, scikit-learn, Plotly Dash, Docker, Google Cloud</p>
+  <ul class="links"><li class="main"><a href="https://audreylyu.github.io/bls-wage-story/">Project page</a></li><li><a href="https://github.com/AudreyLyu/bls-wage-story">Code</a></li><li><a href="https://behind-the-average-195621502085.us-central1.run.app">Live app</a></li><li><a href="https://audreylyu.github.io/bls-wage-story/paper.pdf">Paper</a></li><li><a href="https://youtu.be/peWPuoM-YkU">Video</a></li></ul></div>
+  <figure><a href="https://audreylyu.github.io/bls-wage-story/" tabindex="-1"><svg viewBox="0 0 460 300" role="img" aria-label="Ranking of 19 industries by pay. Tech moves from seventh by county to first by worker."><path d="M130 47.2L330 47.2" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="47.2" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="47.2" r="2.6" fill="#b9c3ca"/><path d="M130 100.0L330 60.4" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="100.0" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="60.4" r="2.6" fill="#b9c3ca"/><path d="M130 34.0L330 73.6" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="34.0" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="73.6" r="2.6" fill="#b9c3ca"/><path d="M130 60.4L330 86.8" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="60.4" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="86.8" r="2.6" fill="#b9c3ca"/><path d="M130 73.6L330 100.0" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="73.6" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="100.0" r="2.6" fill="#b9c3ca"/><path d="M130 86.8L330 113.2" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="86.8" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="113.2" r="2.6" fill="#b9c3ca"/><path d="M130 139.6L330 126.4" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="139.6" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="126.4" r="2.6" fill="#b9c3ca"/><path d="M130 126.4L330 139.6" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="126.4" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="139.6" r="2.6" fill="#b9c3ca"/><path d="M130 179.2L330 152.8" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="179.2" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="152.8" r="2.6" fill="#b9c3ca"/><path d="M130 152.8L330 166.0" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="152.8" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="166.0" r="2.6" fill="#b9c3ca"/><path d="M130 166.0L330 179.2" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="166.0" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="179.2" r="2.6" fill="#b9c3ca"/><path d="M130 232.0L330 192.4" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="232.0" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="192.4" r="2.6" fill="#b9c3ca"/><path d="M130 205.6L330 205.6" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="205.6" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="205.6" r="2.6" fill="#b9c3ca"/><path d="M130 218.8L330 218.8" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="218.8" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="218.8" r="2.6" fill="#b9c3ca"/><path d="M130 258.4L330 232.0" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="258.4" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="232.0" r="2.6" fill="#b9c3ca"/><path d="M130 192.4L330 245.2" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="192.4" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="245.2" r="2.6" fill="#b9c3ca"/><path d="M130 245.2L330 258.4" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="245.2" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="258.4" r="2.6" fill="#b9c3ca"/><path d="M130 271.6L330 271.6" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="271.6" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="271.6" r="2.6" fill="#b9c3ca"/><path d="M130 113.2L330 34.0" stroke="#0b6b61" stroke-width="4" fill="none"/><circle cx="130" cy="113.2" r="5" fill="#0b6b61"/><circle cx="330" cy="34.0" r="5" fill="#0b6b61"/><text x="130" y="16" text-anchor="middle" font-size="15" fill="#566370">by county</text><text x="330" y="16" text-anchor="middle" font-size="15" fill="#566370">by worker</text><text x="116" y="118" text-anchor="end" font-size="17" font-weight="600" fill="#13263a">Tech, 7th</text><text x="344" y="39" font-size="17" font-weight="600" fill="#13263a">1st</text></svg></a></figure>
+</div></section>
+</main>
+<footer><div class="wrap"><p>Audrey Lyu, Michigan. Reach me on <a href="https://www.linkedin.com/in/audrey-lyu">LinkedIn</a>.</p></div></footer>
+</body>
+</html>
