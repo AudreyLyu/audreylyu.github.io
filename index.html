@@ -3,55 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Audrey Lyu: data science projects</title>
-<meta name="description" content="Projects by Audrey Lyu in data science, statistics and risk, each with code, a write-up and a video.">
-<meta property="og:title" content="Audrey Lyu: data science projects">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b6b61'/><path d='M7 22h18M9 17h11M11 12h6' stroke='white' stroke-width='3'/></svg>">
+<title>Audrey Lyu</title>
+<meta name="description" content="Audrey Lyu checks what a number really measures before anyone acts on it. Eleven years in corporate banking and risk, now data science. Three projects told with the same 3,143 dots.">
+<meta property="og:title" content="Audrey Lyu">
+<meta property="og:description" content="I check what a number really measures before anyone acts on it.">
+<meta property="og:image" content="https://audreylyu.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d35f0">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%231d35f0'/><circle cx='16' cy='16' r='5' fill='white'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
-<style>
-.work { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 22px 52px; align-items: center; }
-.work h2 { margin: 0 0 12px; } .work h2 a { color: var(--ink); text-decoration: none; } .work h2 a:hover { color: var(--accent); text-decoration: underline; }
-.work .links { margin-top: 18px; } .work .links a { padding: 7px 13px; font-size: 16px; }
-.work figure a { display: block; } .tools { color: var(--soft); font-size: 16px; margin: 0; }
-svg text { font-family: var(--sans); } 
-@media (max-width: 760px) { .work { grid-template-columns: minmax(0, 1fr); } }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;650&display=block" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<nav class="bar" aria-label="Site"><div class="wrap">
-  <a class="home" href="./">Audrey Lyu</a>
-  <a href="https://github.com/AudreyLyu">GitHub</a><a href="https://www.linkedin.com/in/audrey-lyu">LinkedIn</a><a href="https://www.youtube.com/@AudreyLyu">YouTube</a>
-</div></nav>
-<main id="main">
-<header class="top"><div class="wrap">
-  <h1>I check what a number really measures before anyone acts on it</h1>
-  <p class="lede">I spent 11 years in corporate banking and risk management. I am now completing an M.S. in Data Science and Business Analytics at Wayne State University. Each project below comes with its code, a write-up and a video.</p>
-</div></header>
-<section><div class="wrap work">
-  <div><h2><a href="https://audreylyu.github.io/bls-wage-story/">Behind the Average</a></h2>
-  <p>Tech pays seventh-best of 19 U.S. industries if every county counts once, and best if every worker counts once. I built the data pipeline, a wage model tested on 626 unseen counties, and an interactive app.</p>
-  <p class="tools">Python, scikit-learn, Plotly Dash, Docker, Google Cloud</p>
-  <ul class="links"><li class="main"><a href="https://audreylyu.github.io/bls-wage-story/">Project page</a></li><li><a href="https://github.com/AudreyLyu/bls-wage-story">Code</a></li><li><a href="https://behind-the-average-195621502085.us-central1.run.app">Live app</a></li><li><a href="https://audreylyu.github.io/bls-wage-story/paper.pdf">Paper</a></li><li><a href="https://youtu.be/pv9YDlmgrOU">Video</a></li></ul></div>
-  <figure><a href="https://audreylyu.github.io/bls-wage-story/" tabindex="-1"><svg viewBox="0 0 460 300" role="img" aria-label="Ranking of 19 industries by pay. Tech moves from seventh by county to first by worker."><path d="M130 47.2L330 47.2" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="47.2" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="47.2" r="2.6" fill="#b9c3ca"/><path d="M130 100.0L330 60.4" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="100.0" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="60.4" r="2.6" fill="#b9c3ca"/><path d="M130 34.0L330 73.6" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="34.0" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="73.6" r="2.6" fill="#b9c3ca"/><path d="M130 60.4L330 86.8" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="60.4" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="86.8" r="2.6" fill="#b9c3ca"/><path d="M130 73.6L330 100.0" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="73.6" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="100.0" r="2.6" fill="#b9c3ca"/><path d="M130 86.8L330 113.2" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="86.8" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="113.2" r="2.6" fill="#b9c3ca"/><path d="M130 139.6L330 126.4" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="139.6" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="126.4" r="2.6" fill="#b9c3ca"/><path d="M130 126.4L330 139.6" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="126.4" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="139.6" r="2.6" fill="#b9c3ca"/><path d="M130 179.2L330 152.8" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="179.2" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="152.8" r="2.6" fill="#b9c3ca"/><path d="M130 152.8L330 166.0" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="152.8" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="166.0" r="2.6" fill="#b9c3ca"/><path d="M130 166.0L330 179.2" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="166.0" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="179.2" r="2.6" fill="#b9c3ca"/><path d="M130 232.0L330 192.4" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="232.0" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="192.4" r="2.6" fill="#b9c3ca"/><path d="M130 205.6L330 205.6" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="205.6" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="205.6" r="2.6" fill="#b9c3ca"/><path d="M130 218.8L330 218.8" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="218.8" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="218.8" r="2.6" fill="#b9c3ca"/><path d="M130 258.4L330 232.0" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="258.4" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="232.0" r="2.6" fill="#b9c3ca"/><path d="M130 192.4L330 245.2" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="192.4" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="245.2" r="2.6" fill="#b9c3ca"/><path d="M130 245.2L330 258.4" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="245.2" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="258.4" r="2.6" fill="#b9c3ca"/><path d="M130 271.6L330 271.6" stroke="#b9c3ca" stroke-width="1.6" fill="none"/><circle cx="130" cy="271.6" r="2.6" fill="#b9c3ca"/><circle cx="330" cy="271.6" r="2.6" fill="#b9c3ca"/><path d="M130 113.2L330 34.0" stroke="#0b6b61" stroke-width="4" fill="none"/><circle cx="130" cy="113.2" r="5" fill="#0b6b61"/><circle cx="330" cy="34.0" r="5" fill="#0b6b61"/><text x="130" y="16" text-anchor="middle" font-size="15" fill="#566370">by county</text><text x="330" y="16" text-anchor="middle" font-size="15" fill="#566370">by worker</text><text x="116" y="118" text-anchor="end" font-size="17" font-weight="600" fill="#13263a">Tech, 7th</text><text x="344" y="39" font-size="17" font-weight="600" fill="#13263a">1st</text></svg></a></figure>
+<a class="skip" href="#wage">Skip to the projects</a>
+<canvas id="dots" aria-hidden="true"></canvas>
+<nav class="rail" aria-label="Sections">
+  <a href="#top"><span>Audrey Lyu</span></a><a href="#wage"><span>Wages</span></a><a href="#crash"><span>Crashes</span></a><a href="#doubles"><span>Doubles</span></a><a href="#about"><span>About</span></a><a href="#contact"><span>Contact</span></a>
+</nav>
+<main>
+
+<section id="top" data-scene="portrait"><div class="in hero">
+  <header><strong>Audrey Lyu</strong><nav aria-label="Profiles"><a href="https://www.linkedin.com/in/audrey-lyu">LinkedIn</a><a href="https://github.com/AudreyLyu">GitHub</a><a href="https://www.youtube.com/@AudreyLyu">YouTube</a></nav></header>
+  <div class="words">
+    <h1>I check what a number really measures before anyone acts on it</h1>
+    <p class="lede">Eleven years in corporate banking and risk.<br>Now data science.</p>
+  </div>
+  <div class="stage" data-stage role="img" aria-label="Portrait of Audrey Lyu drawn with 3,143 white dots"></div>
+  <p class="cue">These are 3,143 dots, one for every U.S. county in my wage study. Scroll, and they go to work.<u aria-hidden="true"></u></p>
 </div></section>
-<section><div class="wrap work">
-  <div><h2><a href="https://audreylyu.github.io/michigan-crash-severity/">Night, Darkness and Road Features</a></h2>
-  <p>Three common crash statistics point road agencies the wrong way. Using 1.3 million Michigan crashes, I rebuild each one around the decision it serves: where to light, which roads to redesign, and what can be known in advance.</p>
-  <p class="tools">Python, statsmodels, LightGBM, GeoPandas, PyTorch</p>
-  <ul class="links"><li class="main"><a href="https://audreylyu.github.io/michigan-crash-severity/">Project page</a></li><li><a href="https://github.com/AudreyLyu/michigan-crash-severity">Code</a></li><li><a href="https://audreylyu.github.io/michigan-crash-severity/paper.pdf">Paper</a></li><li><a href="https://youtu.be/x9Yvdt7KBwQ">Video</a></li></ul></div>
-  <figure><a href="https://audreylyu.github.io/michigan-crash-severity/" tabindex="-1"><svg viewBox="0 0 460 300" role="img" aria-label="Share of Detroit crashes that kill or seriously injure someone, by hour. It peaks near 5 percent at 1 a.m."><rect x="205.3" y="20" width="139.2" height="230" fill="#e8edf2"/><path d="M40.0 192.2 L57.4 188.7 L74.8 185.6 L92.2 191.3 L109.6 187.5 L127.0 172.4 L144.4 163.9 L161.8 124.4 L179.2 119.9 L196.6 81.2 L214.0 102.1 L231.4 76.1 L248.8 70.9 L266.2 57.6 L283.6 58.2 L301.0 74.7 L318.4 108.6 L335.8 130.3 L353.2 167.5 L370.6 192.9 L388.0 205.3 L405.4 206.4 L422.8 193.3 L440.2 193.5" fill="none" stroke="#0b6b61" stroke-width="3.4" stroke-linejoin="round"/><path d="M40 250H442" stroke="#566370"/><text x="40" y="272" text-anchor="middle" font-size="14" fill="#566370">noon</text><text x="144" y="272" text-anchor="middle" font-size="14" fill="#566370">6 p.m.</text><text x="249" y="272" text-anchor="middle" font-size="14" fill="#566370">midnight</text><text x="353" y="272" text-anchor="middle" font-size="14" fill="#566370">6 a.m.</text><circle cx="266.2" cy="57.6" r="5.5" fill="#c2492f"/><text x="268" y="46" text-anchor="middle" font-size="16" font-weight="600" fill="#13263a">4.9% at 1 a.m.</text><text x="40" y="14" font-size="14" fill="#566370">severe share of crashes in Detroit</text></svg></a></figure>
+
+<section id="wage" data-scene="map"><div class="in split">
+  <div class="words">
+    <h2>Does tech pay best? That depends on who gets counted.</h2>
+    <div class="switch" role="group" aria-label="Who gets counted">
+      <button type="button" id="by-county" aria-pressed="true">Every county once</button><button type="button" id="by-worker" aria-pressed="false">Every worker once</button>
+    </div>
+    <div class="read" aria-live="polite"><b id="rank">7th</b><p><span id="pay">$1,238</span> a week <span id="who">in the typical county</span>.<br>Rank among 19 industries.</p></div>
+    <p id="wage-text">Give each county one vote, and tech is only the seventh-best payer.</p>
+    <ul class="links"><li><a href="https://audreylyu.github.io/bls-wage-story/">See the project</a></li><li><a href="https://behind-the-average-195621502085.us-central1.run.app">Open the app</a></li><li><a href="https://audreylyu.github.io/bls-wage-story/paper.pdf">Paper</a></li><li><a href="https://github.com/AudreyLyu/bls-wage-story">Code</a></li><li><a href="https://youtu.be/pv9YDlmgrOU">Video</a></li></ul>
+    <p class="tools">Python, scikit-learn, Plotly Dash, Docker, Google Cloud</p>
+  </div>
+  <figure><div class="stage" data-stage role="img" aria-label="Map of U.S. counties drawn as dots. Sized by tech workers, a few dots in the Bay Area, Seattle, New York, Los Angeles and Atlanta dwarf the rest."><i></i><i></i><i></i><i></i><i></i></div>
+  <figcaption>Tech is the information sector in the 2024 BLS county data. Pale dots publish no tech figure.</figcaption></figure>
 </div></section>
-<section><div class="wrap work">
-  <div><h2><a href="https://audreylyu.github.io/olympic-doubles-selection/">Twelve Teams from 4.3 Million Matches</a></h2>
-  <p>Choosing Olympic doubles teams takes one line of scoring and a long look at the records. One wrong rating would have changed the roster. The pipeline finds it, repairs it, and tests the answer under six other rules.</p>
-  <p class="tools">PySpark, Databricks, pytest</p>
-  <ul class="links"><li class="main"><a href="https://audreylyu.github.io/olympic-doubles-selection/">Project page</a></li><li><a href="https://github.com/AudreyLyu/olympic-doubles-selection">Code</a></li><li><a href="https://audreylyu.github.io/olympic-doubles-selection/report.pdf">Report</a></li><li><a href="https://youtu.be/sVKoPb_TqeE">Video</a></li></ul></div>
-  <figure><a href="https://audreylyu.github.io/olympic-doubles-selection/" tabindex="-1"><svg viewBox="0 0 460 300" role="img" aria-label="Distribution of player ratings on a log scale, with a small elite group above 4,000."><path d="M30 250H446" stroke="#566370"/><rect x="40.3" y="232.0" width="8.6" height="18.0" fill="#b9c3ca"/><rect x="50.6" y="203.3" width="8.6" height="46.7" fill="#b9c3ca"/><rect x="60.9" y="163.4" width="8.6" height="86.6" fill="#b9c3ca"/><rect x="71.2" y="140.0" width="8.6" height="110.0" fill="#b9c3ca"/><rect x="81.5" y="118.8" width="8.6" height="131.2" fill="#b9c3ca"/><rect x="91.8" y="101.1" width="8.6" height="148.9" fill="#b9c3ca"/><rect x="102.1" y="85.1" width="8.6" height="164.9" fill="#b9c3ca"/><rect x="112.4" y="71.7" width="8.6" height="178.3" fill="#b9c3ca"/><rect x="122.7" y="63.7" width="8.6" height="186.3" fill="#b9c3ca"/><rect x="133.0" y="63.7" width="8.6" height="186.3" fill="#b9c3ca"/><rect x="143.3" y="71.8" width="8.6" height="178.2" fill="#b9c3ca"/><rect x="153.6" y="85.0" width="8.6" height="165.0" fill="#b9c3ca"/><rect x="163.9" y="100.9" width="8.6" height="149.1" fill="#b9c3ca"/><rect x="174.2" y="118.3" width="8.6" height="131.7" fill="#b9c3ca"/><rect x="184.5" y="139.0" width="8.6" height="111.0" fill="#b9c3ca"/><rect x="194.8" y="162.3" width="8.6" height="87.7" fill="#b9c3ca"/><rect x="205.1" y="195.3" width="8.6" height="54.7" fill="#b9c3ca"/><rect x="215.4" y="221.8" width="8.6" height="28.2" fill="#b9c3ca"/><rect x="349.3" y="232.0" width="8.6" height="18.0" fill="#0b6b61"/><rect x="359.6" y="205.5" width="8.6" height="44.5" fill="#0b6b61"/><rect x="369.9" y="181.3" width="8.6" height="68.7" fill="#0b6b61"/><rect x="380.2" y="162.2" width="8.6" height="87.8" fill="#0b6b61"/><rect x="390.5" y="149.3" width="8.6" height="100.7" fill="#0b6b61"/><rect x="400.8" y="151.3" width="8.6" height="98.7" fill="#0b6b61"/><rect x="411.1" y="153.5" width="8.6" height="96.5" fill="#0b6b61"/><rect x="421.4" y="155.9" width="8.6" height="94.1" fill="#0b6b61"/><rect x="431.7" y="176.5" width="8.6" height="73.5" fill="#0b6b61"/><text x="133" y="272" text-anchor="middle" font-size="14" fill="#566370">rating 1,500</text><text x="406" y="272" text-anchor="middle" font-size="14" fill="#566370">4,200</text><text x="406" y="118" text-anchor="middle" font-size="16" font-weight="600" fill="#13263a">1,076 elite</text></svg></a></figure>
+
+<section id="crash" data-scene="rose"><div class="in split flip">
+  <figure><div class="stage" data-stage role="img" aria-label="Twenty-four hour clock of crashes. The night hours have few crashes and the highest share of severe ones."><output id="hour"><b>4.3%</b><span>severe at 2&nbsp;a.m.</span></output><em style="--x:50%;--y:0%">midnight</em><em style="--x:100%;--y:50%">6 a.m.</em><em style="--x:50%;--y:100%">noon</em><em style="--x:0%;--y:50%">6 p.m.</em></div></figure>
+  <div class="words">
+    <h2>The hours with the fewest crashes have the worst ones.</h2>
+    <p>Each dot is about 421 crashes in Southeast Michigan. In the red ones, someone was killed or seriously injured. At night the red ring thins far less than everything around it.</p>
+    <p>I took the night apart to see why. At the same hour of the day, darkness goes with worse crashes for people on foot, and not for anyone else.</p>
+    <ul class="links"><li><a href="https://audreylyu.github.io/michigan-crash-severity/">See the project</a></li><li><a href="https://audreylyu.github.io/michigan-crash-severity/paper.pdf">Paper</a></li><li><a href="https://github.com/AudreyLyu/michigan-crash-severity">Code</a></li><li><a href="https://youtu.be/x9Yvdt7KBwQ">Video</a></li></ul>
+    <p class="tools">Python, statsmodels, LightGBM, GeoPandas, PyTorch</p>
+    <p class="tools">Crash data: SEMCOG. Copyright © 2026 SEMCOG. All Rights Reserved. Reproduction or Use Without Permission is Prohibited.</p>
+  </div>
+</div></section>
+
+<section id="doubles" data-scene="court"><div class="in split">
+  <div class="words">
+    <h2>One of these records is wrong. Can you find it?</h2>
+    <p id="hunt" aria-live="polite">Look for the dot that is a little too big.</p>
+    <p><button type="button" class="act" id="show">Show me</button></p>
+    <p>I wrote a pipeline that does this on 4.3 million match records, then picks twelve doubles teams for the United States and Canada. One wrong rating would have changed a team.</p>
+    <ul class="links"><li><a href="https://audreylyu.github.io/olympic-doubles-selection/">See the project</a></li><li><a href="https://audreylyu.github.io/olympic-doubles-selection/report.pdf">Report</a></li><li><a href="https://github.com/AudreyLyu/olympic-doubles-selection">Code</a></li><li><a href="https://youtu.be/sVKoPb_TqeE">Video</a></li></ul>
+    <p class="tools">PySpark, Databricks, pytest</p>
+  </div>
+  <figure><div class="stage" data-stage role="img" aria-label="Pickleball court drawn with 3,143 dots, one of them larger than the others"></div>
+  <figcaption>The association and its players are fictional. The errors are the kind that real records contain.</figcaption></figure>
+</div></section>
+
+<section id="about" data-scene="years"><div class="in about">
+  <img src="img/audrey.jpg" width="560" height="560" alt="Audrey Lyu">
+  <div class="words">
+    <h2>Eleven years in a bank, then back to school</h2>
+    <p>At China Merchants Bank in Shenzhen I evaluated corporate loans, wrote risk policy and helped to build the bank’s research and risk platform. In 2026 I started a master’s in data science and business analytics at Wayne State University.</p>
+    <p>The question has stayed the same: can we trust this number enough to act on it?</p>
+  </div>
+  <div class="stage" data-stage id="years"></div>
+</div></section>
+
+<section id="contact" data-scene="one"><div class="in end">
+  <div class="stage" data-stage><button type="button" id="one" aria-label="Show what the average leaves out"></button></div>
+  <div class="words">
+    <h2>This is the average of all 3,143 dots.</h2>
+    <p class="lede">It is easy to act on, and it leaves out almost everything. Touch it to see what is missing.</p>
+    <p><a class="big" href="https://www.linkedin.com/in/audrey-lyu">Write to me on LinkedIn</a></p>
+  </div>
+  <footer><span>Audrey Lyu, Michigan</span><nav aria-label="Profiles"><a href="https://github.com/AudreyLyu">GitHub</a><a href="https://www.youtube.com/@AudreyLyu">YouTube</a></nav></footer>
 </div></section>
 </main>
-<footer><div class="wrap"><p>Audrey Lyu, Michigan. Reach me on <a href="https://www.linkedin.com/in/audrey-lyu">LinkedIn</a>.</p></div></footer>
+<div id="tip" role="status"></div>
+<script src="dots.js"></script>
+<script src="home.js"></script>
 </body>
 </html>

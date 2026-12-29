@@ -1,0 +1,61 @@
+:root { --blue: #1d35f0; --pink: #ffc1da; --night: #0d0c14; --ball: #def141; --red: #ff3b1f; --ink: #12123a; --pad: clamp(20px, 5.4vw, 92px); color-scheme: light; }
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--blue); color: var(--ink); font: 400 clamp(17px, 1.25vw, 20px)/1.5 "Hanken Grotesk", system-ui, sans-serif; overflow-x: clip; }
+#dots { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100lvh; z-index: 1; pointer-events: none; }
+section { position: relative; background: var(--bg); color: var(--fg); min-height: 140svh; }
+.in { position: sticky; top: 0; z-index: 2; min-height: 100svh; padding: clamp(24px, 4.5svh, 54px) var(--pad); }
+h1, h2, .read b, #hour b { font-family: Gloock, "Bodoni 72", Didot, serif; font-weight: 400; letter-spacing: -.018em; text-wrap: balance; }
+h1 { font-size: clamp(44px, min(6vw, 10.8svh), 116px); line-height: .98; margin: 0; }
+h2 { font-size: clamp(34px, min(4.2vw, 7.6svh), 78px); line-height: 1.01; margin: 0 0 .5em; }
+p { margin: 0 0 1em; max-width: 34em; text-wrap: pretty; }
+a { color: inherit; text-decoration-thickness: 1.5px; text-underline-offset: .22em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 3px; }
+figure { margin: 0; } figcaption { font-size: 15px; line-height: 1.4; opacity: .72; max-width: 40em; margin-top: 14px; }
+.lede { font-size: clamp(19px, 1.65vw, 27px); line-height: 1.35; font-weight: 500; }
+.skip { position: absolute; left: -999px; z-index: 9; background: #fff; color: #000; padding: 10px 16px; } .skip:focus { left: 10px; top: 10px; }
+
+#top, #contact { --bg: var(--blue); --fg: #fff; } #wage { --bg: var(--pink); --fg: var(--ink); } #crash { --bg: var(--night); --fg: #f3f1ff; } #doubles { --bg: var(--ball); --fg: #14170a; } #about { --bg: #fff; --fg: var(--ink); }
+
+.hero { display: grid; grid-template: auto 1fr auto / minmax(0, 1.16fr) minmax(0, 1fr); }
+.hero header { grid-column: 1 / -1; } header, footer { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; font-weight: 650; }
+header nav, footer nav { display: flex; gap: clamp(14px, 2vw, 34px); } header a, footer a { text-decoration: none; padding: 8px 0; } header a:hover, footer a:hover { text-decoration: underline; }
+.hero .words { align-self: center; } .hero .words .lede { margin: 1.3em 0 0; max-width: 22em; }
+.hero .stage { grid-area: 2 / 2 / 4 / 3; align-self: center; justify-self: end; width: min(51vw, 84svh); aspect-ratio: 1; margin-right: calc(var(--pad) * -.8); }
+.cue { margin: 0; max-width: 25em; font-size: 17px; position: relative; } .cue u { position: absolute; left: 3px; top: calc(100% + 2px); width: 7px; height: 7px; border-radius: 50%; background: #fff; animation: fall 2.2s cubic-bezier(.5, 0, .8, .4) infinite; } @keyframes fall { 0%, 15% { transform: none; opacity: 0; } 30% { opacity: 1; } 85%, 100% { transform: translateY(44px); opacity: 0; } }
+
+.split { display: grid; grid-template-columns: minmax(0, 5.7fr) minmax(0, 8fr); gap: clamp(26px, 3.6vw, 74px); align-items: center; } .flip { grid-template-columns: minmax(0, 6.4fr) minmax(0, 5fr); }
+.stage { position: relative; }
+#wage .stage { aspect-ratio: 1 / .7; } #crash .stage { width: min(100%, 80svh); aspect-ratio: 1; margin: auto; } #doubles .stage { aspect-ratio: 44 / 20; cursor: crosshair; }
+.switch { display: inline-flex; background: #ffffff8c; border-radius: 99px; padding: 5px; margin: 0 0 1.5em; }
+.switch button { font: 650 16px/1.2 "Hanken Grotesk", system-ui, sans-serif; color: inherit; background: none; border: 0; border-radius: 99px; padding: 13px 20px; cursor: pointer; transition: background .3s, color .3s; } .switch [aria-pressed=true] { background: var(--blue); color: #fff; }
+.read { display: flex; align-items: center; gap: 22px; margin: 0 0 1em; } .read b { font-size: clamp(70px, min(7.6vw, 14svh), 140px); line-height: .95; color: var(--blue); min-width: 1.62em; } .read p { margin: 0; font-weight: 500; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.links { list-style: none; display: flex; flex-wrap: wrap; gap: 2px clamp(15px, 1.5vw, 26px); padding: 0; margin: 1.6em 0 0; font-weight: 650; } .links a { display: inline-block; padding: 9px 0; } .tools { font-size: 15px; opacity: .72; margin: .5em 0 0; } .tools + .tools { font-size: 13px; line-height: 1.45; margin-top: .9em; } .links li:first-child a::after { content: " \2192"; }
+.stage i { position: absolute; font: 650 15px/1 "Hanken Grotesk", sans-serif; transform: translateY(-50%); opacity: 0; transition: opacity .5s; white-space: nowrap; } .sized .stage i { opacity: 1; transition-delay: .9s; }
+.stage em { position: absolute; left: var(--x); top: var(--y); transform: translate(-50%, -50%); font: 500 15px/1 "Hanken Grotesk", sans-serif; color: #b9b5d8; background: var(--night); padding: 6px 11px; white-space: nowrap; }
+#crash .stage { cursor: pointer; touch-action: pan-y; } #hour { position: absolute; inset: 38% 38.4%; display: grid; place-content: center; text-align: center; line-height: 1.15; } #hour b { font-size: clamp(24px, 2.9vw, 50px); line-height: 1; } #hour span { font-size: clamp(12px, 1vw, 17px); line-height: 1.2; color: #ff8a76; font-weight: 650; max-width: 6em; margin: 3px auto 0; }
+.act { font: 650 17px/1 "Hanken Grotesk", system-ui, sans-serif; background: #14170a; color: var(--ball); border: 0; border-radius: 99px; padding: 16px 26px; cursor: pointer; transition: transform .2s; } .act:hover { transform: scale(1.05); }
+#hunt { font-weight: 650; font-size: 1.15em; }
+
+.about { display: grid; grid-template: auto 1fr / minmax(200px, 3fr) minmax(0, 8fr); gap: clamp(20px, 3.4svh, 44px) clamp(28px, 5vw, 84px); align-items: center; } .about img { width: 100%; height: auto; max-width: min(270px, 28svh); display: block; border-radius: 50%; } .about h2 { margin-bottom: .35em; } .about .words p { max-width: 38em; }
+#years { grid-column: 1 / -1; height: 100%; min-height: min(330px, 48svh); } #years span { position: absolute; font-size: 15px; line-height: 1.25; white-space: nowrap; } #years span b { font-weight: 650; margin-right: .55em; }
+
+.end { display: grid; grid-template: 1fr auto / minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 20px clamp(28px, 5vw, 96px); } .end .stage { width: min(100%, 74svh); aspect-ratio: 1; justify-self: center; } .end footer { grid-column: 1 / -1; font-size: 16px; }
+#one { position: absolute; inset: 0; margin: auto; width: 100%; height: 100%; background: none; border: 0; border-radius: 50%; cursor: pointer; }
+.big { display: inline-block; font-weight: 650; background: #fff; color: var(--blue); text-decoration: none; padding: 19px 30px; border-radius: 99px; transition: transform .2s; } .big:hover { transform: scale(1.04); }
+
+.rail { position: fixed; right: clamp(10px, 1.5vw, 26px); top: 50%; transform: translateY(-50%); z-index: 4; display: grid; color: #fff; transition: color .5s; } .rail a { display: flex; align-items: center; justify-content: flex-end; gap: 10px; height: 30px; text-decoration: none; font: 650 14px/1 "Hanken Grotesk", sans-serif; } .rail a::after { content: ""; width: 9px; height: 9px; border-radius: 50%; background: currentColor; opacity: .45; transition: transform .3s, opacity .3s; } .rail a:hover::after { opacity: 1; } .rail .on::after { transform: scale(1.75); opacity: 1; } .rail span { opacity: 0; transition: opacity .2s; } .rail a:hover span, .rail a:focus-visible span { opacity: 1; }
+#tip { position: fixed; z-index: 5; left: 0; top: 0; pointer-events: none; background: var(--ink); color: #fff; font-size: 15px; line-height: 1.35; padding: 9px 14px; border-radius: 10px; opacity: 0; transition: opacity .15s; max-width: 250px; } #tip b { display: block; font-weight: 650; }
+
+@media (max-width: 820px) {
+  .rail { display: none; } section { min-height: 0; } .in { position: relative; min-height: 0; padding-block: 56px; }
+  .hero { grid-template: auto auto auto auto / minmax(0, 1fr); padding-top: 18px; min-height: 100svh; } .hero .stage { grid-area: 2 / 1; width: min(100%, 52svh); justify-self: center; margin: 4px 0 0; } .hero .words { grid-row: 3; } .cue { grid-row: 4; margin-top: 18px; font-size: 16px; }
+  h1 { font-size: clamp(38px, 11.4vw, 74px); } .split, .flip, .end { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .split .words { display: contents; } .split .words > * { order: 3; margin-block: 0; } .split h2, .switch, .read, .split #hunt { order: 1 !important; } .split figure { order: 2 !important; margin-block: 8px; } .switch { justify-self: stretch; }
+  #crash .stage { width: calc(100% - 44px); } #doubles .stage { aspect-ratio: 20 / 44; width: min(100%, 330px); margin: auto; } #hour { inset: 37% 36%; } #hour b { font-size: 23px; } #hour span { font-size: 12px; } .cue u { display: none; }
+  .about { grid-template: none / minmax(0, 1fr); } .about img { max-width: 190px; } #years { min-height: 540px; } .end { grid-template-rows: none; } .end .stage { width: min(86%, 380px); }
+  .switch { display: flex; } .switch button { flex: 1; padding-inline: 8px; } .stage i, .stage em { font-size: 14px; } 
+}
+@media (max-width: 600px) { #years span { white-space: normal; max-width: 250px; } #years span b { display: block; margin: 0; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
