@@ -4,33 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Audrey Lyu</title>
-<meta name="description" content="Audrey Lyu checks what a number really measures before anyone acts on it. Eleven years in corporate banking and risk, now data science. Three projects told with the same 3,143 dots.">
+<meta name="description" content="Audrey Lyu checks what a number really measures before anyone acts on it. Eleven years in corporate banking and risk, now data science. Three projects, each with a site, code, a paper and a video.">
 <meta property="og:title" content="Audrey Lyu">
 <meta property="og:description" content="I check what a number really measures before anyone acts on it.">
-<meta property="og:image" content="https://audreylyu.github.io/img/share.jpg">
+<meta property="og:image" content="https://audreylyu.github.io/img/share.jpg?v=3">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1d35f0">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%231d35f0'/><circle cx='16' cy='16' r='5' fill='white'/></svg>">
+<meta name="theme-color" content="#1b1918">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%231b1918'/><circle cx='16' cy='16' r='5' fill='%23d8ae9c'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;650&display=block" rel="stylesheet">
-<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="home.css?v=3">
 </head>
 <body>
 <a class="skip" href="#wage">Skip to the projects</a>
 <canvas id="dots" aria-hidden="true"></canvas>
-<nav class="rail" aria-label="Sections">
-  <a href="#top"><span>Audrey Lyu</span></a><a href="#wage"><span>Wages</span></a><a href="#crash"><span>Crashes</span></a><a href="#doubles"><span>Doubles</span></a><a href="#about"><span>About</span></a><a href="#contact"><span>Contact</span></a>
-</nav>
+<header class="nav"><div>
+  <a class="me" href="#top">Audrey Lyu</a><a href="#wage">Wages</a><a href="#crash">Crashes</a><a href="#doubles">Doubles</a><a class="about-link" href="#about">About</a><span class="gap"></span><a class="out" href="https://www.linkedin.com/in/audrey-lyu">LinkedIn</a><a class="out" href="https://github.com/AudreyLyu">GitHub</a>
+</div></header>
 <main>
 
-<section id="top" data-scene="portrait"><div class="in hero">
-  <header><strong>Audrey Lyu</strong><nav aria-label="Profiles"><a href="https://www.linkedin.com/in/audrey-lyu">LinkedIn</a><a href="https://github.com/AudreyLyu">GitHub</a><a href="https://www.youtube.com/@AudreyLyu">YouTube</a></nav></header>
+<section id="top" data-scene="photo"><div class="in hero">
   <div class="words">
     <h1>I check what a number really measures before anyone acts on it</h1>
     <p class="lede">Eleven years in corporate banking and risk.<br>Now data science.</p>
+    <ul class="list"><li><a href="#wage"><b>Wages</b><span>Tech pay ranks seventh, or first</span></a></li><li><a href="#crash"><b>Crashes</b><span>The worst hour is 2 a.m.</span></a></li><li><a href="#doubles"><b>Doubles</b><span>Twelve teams, 4.3 million records</span></a></li></ul>
   </div>
-  <div class="stage" data-stage role="img" aria-label="Portrait of Audrey Lyu drawn with 3,143 white dots"></div>
-  <p class="cue">These are 3,143 dots, one for every U.S. county in my wage study. Scroll, and they go to work.<u aria-hidden="true"></u></p>
+  <div class="stage" data-stage><img src="img/portrait.webp" width="1120" height="1120" alt="Audrey Lyu" fetchpriority="high"></div>
 </div></section>
 
 <section id="wage" data-scene="map"><div class="in split">
@@ -45,14 +44,17 @@
     <p class="tools">Python, scikit-learn, Plotly Dash, Docker, Google Cloud</p>
   </div>
   <figure><div class="stage" data-stage role="img" aria-label="Map of U.S. counties drawn as dots. Sized by tech workers, a few dots in the Bay Area, Seattle, New York, Los Angeles and Atlanta dwarf the rest."><i></i><i></i><i></i><i></i><i></i></div>
-  <figcaption>Tech is the information sector in the 2024 BLS county data. Pale dots publish no tech figure.</figcaption></figure>
+  <figcaption>Tech is the information sector in the 2024 BLS county data. Faint dots publish no tech figure.</figcaption></figure>
 </div></section>
 
-<section id="crash" data-scene="rose"><div class="in split flip">
-  <figure><div class="stage" data-stage role="img" aria-label="Twenty-four hour clock of crashes. The night hours have few crashes and the highest share of severe ones."><output id="hour"><b>4.3%</b><span>severe at 2&nbsp;a.m.</span></output><em style="--x:50%;--y:0%">midnight</em><em style="--x:100%;--y:50%">6 a.m.</em><em style="--x:50%;--y:100%">noon</em><em style="--x:0%;--y:50%">6 p.m.</em></div></figure>
+<section id="crash" data-scene="clock"><div class="in split flip">
+  <figure><div class="stage" data-stage role="img" aria-label="Twenty-four hour clock with one bar an hour. Crashes peak at 5 p.m. The share of severe crashes peaks at 2 a.m."><output id="hour"><b>114,702</b><span>crashes at 5&nbsp;p.m.</span></output><em style="--x:50%;--y:1.5%">midnight</em><em style="--x:98%;--y:50%">6 a.m.</em><em style="--x:50%;--y:98.5%">noon</em><em style="--x:2%;--y:50%">6 p.m.</em></div></figure>
   <div class="words">
     <h2>The hours with the fewest crashes have the worst ones.</h2>
-    <p>Each dot is about 421 crashes in Southeast Michigan. In the red ones, someone was killed or seriously injured. At night the red ring thins far less than everything around it.</p>
+    <div class="switch" role="group" aria-label="What the clock shows">
+      <button type="button" id="by-count" aria-pressed="true">How many crashes</button><button type="button" id="by-harm" aria-pressed="false">How severe</button>
+    </div>
+    <p id="crash-text" aria-live="polite">Count every crash in Southeast Michigan, and the afternoon rush stands out.</p>
     <p>I took the night apart to see why. At the same hour of the day, darkness goes with worse crashes for people on foot, and not for anyone else.</p>
     <ul class="links"><li><a href="https://audreylyu.github.io/michigan-crash-severity/">See the project</a></li><li><a href="https://audreylyu.github.io/michigan-crash-severity/paper.pdf">Paper</a></li><li><a href="https://github.com/AudreyLyu/michigan-crash-severity">Code</a></li><li><a href="https://youtu.be/x9Yvdt7KBwQ">Video</a></li></ul>
     <p class="tools">Python, statsmodels, LightGBM, GeoPandas, PyTorch</p>
@@ -63,22 +65,21 @@
 <section id="doubles" data-scene="court"><div class="in split">
   <div class="words">
     <h2>One of these records is wrong. Can you find it?</h2>
-    <p id="hunt" aria-live="polite">Look for the dot that is a little too big.</p>
+    <p id="hunt" aria-live="polite">Look for the ball that is a little too big.</p>
     <p><button type="button" class="act" id="show">Show me</button></p>
     <p>I wrote a pipeline that does this on 4.3 million match records, then picks twelve doubles teams for the United States and Canada. One wrong rating would have changed a team.</p>
     <ul class="links"><li><a href="https://audreylyu.github.io/olympic-doubles-selection/">See the project</a></li><li><a href="https://audreylyu.github.io/olympic-doubles-selection/report.pdf">Report</a></li><li><a href="https://github.com/AudreyLyu/olympic-doubles-selection">Code</a></li><li><a href="https://youtu.be/sVKoPb_TqeE">Video</a></li></ul>
     <p class="tools">PySpark, Databricks, pytest</p>
   </div>
-  <figure><div class="stage" data-stage role="img" aria-label="Pickleball court drawn with 3,143 dots, one of them larger than the others"></div>
+  <figure><div class="stage" data-stage role="img" aria-label="Pickleball court with 24 balls, one of them larger than the others"><i id="note">recorded 5,000<br>should be 4,384</i></div>
   <figcaption>The association and its players are fictional. The errors are the kind that real records contain.</figcaption></figure>
 </div></section>
 
 <section id="about" data-scene="years"><div class="in about">
-  <img src="img/audrey.jpg" width="560" height="560" alt="Audrey Lyu">
   <div class="words">
     <h2>Eleven years in a bank, then back to school</h2>
-    <p>At China Merchants Bank in Shenzhen I evaluated corporate loans, wrote risk policy and helped to build the bank’s research and risk platform. In 2026 I started a master’s in data science and business analytics at Wayne State University.</p>
-    <p>The question has stayed the same: can we trust this number enough to act on it?</p>
+    <div><p>At China Merchants Bank in Shenzhen I evaluated corporate loans, wrote risk policy and helped to build the bank’s research and risk platform. In 2026 I started a master’s in data science and business analytics at Wayne State University.</p>
+    <p>The question has stayed the same: can we trust this number enough to act on it?</p></div>
   </div>
   <div class="stage" data-stage id="years"></div>
 </div></section>
@@ -86,15 +87,15 @@
 <section id="contact" data-scene="one"><div class="in end">
   <div class="stage" data-stage><button type="button" id="one" aria-label="Show what the average leaves out"></button></div>
   <div class="words">
-    <h2>This is the average of all 3,143 dots.</h2>
+    <h2>This is the average of 3,143 counties.</h2>
     <p class="lede">It is easy to act on, and it leaves out almost everything. Touch it to see what is missing.</p>
     <p><a class="big" href="https://www.linkedin.com/in/audrey-lyu">Write to me on LinkedIn</a></p>
   </div>
-  <footer><span>Audrey Lyu, Michigan</span><nav aria-label="Profiles"><a href="https://github.com/AudreyLyu">GitHub</a><a href="https://www.youtube.com/@AudreyLyu">YouTube</a></nav></footer>
+  <footer><span>Audrey Lyu, Michigan</span><nav aria-label="Profiles"><a href="https://www.linkedin.com/in/audrey-lyu">LinkedIn</a><a href="https://github.com/AudreyLyu">GitHub</a><a href="https://www.youtube.com/@AudreyLyu">YouTube</a></nav></footer>
 </div></section>
 </main>
 <div id="tip" role="status"></div>
-<script src="dots.js"></script>
-<script src="home.js"></script>
+<script src="dots.js?v=3"></script>
+<script src="home.js?v=3"></script>
 </body>
 </html>
