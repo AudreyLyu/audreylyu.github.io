@@ -11,7 +11,7 @@
   const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
   // One small palette a scene, all greyed (Morandi): land or track, quiet marks, marks, highlight
   const TONE = { dust: '#cbbfb2', map: { land: '#cbb7ab', faint: '#ab968b', dot: '#5f524c', big: '#8a766c', hot: '#9c5848' }, clock: { track: '#5b676f', track2: '#6f7c85', bar: '#b3bcc0', hot: '#dfb09d', now: '#f6f1ea', now2: '#f3d3c5' },
-    court: { floor: '#aab19d', line: '#f4f0e6b8', net: '#332d2a', ball: '#f4f0e6', hot: '#9c5848' }, years: { bar: '#b0a498', hot: '#6f8997' }, one: { land: '#393431', dot: '#b5aa9d', hot: '#d8ae9c' } };
+    court: { floor: '#aab19d', line: '#f4f0e6b8', net: '#332d2a', ball: '#f4f0e6', hot: '#9c5848' }, one: { land: '#393431', dot: '#b5aa9d', hot: '#d8ae9c' } };
   const cDust = rgb(TONE.dust), cFaint = rgb(TONE.map.faint), cDot = rgb(TONE.map.dot), cBig = rgb(TONE.map.big), cHot = rgb(TONE.map.hot), cBall = rgb(TONE.court.ball), cOne = rgb(TONE.one.hot), cOneDot = rgb(TONE.one.dot);
   const paint = (i, c) => { tcol[i * 3] = c[0]; tcol[i * 3 + 1] = c[1]; tcol[i * 3 + 2] = c[2]; };
   for (let i = 0; i < N; i++) stiff[i] = 34 + 46 * rnd();
@@ -31,7 +31,6 @@
     },
     clock(i, b) { const h = C.of[i], a = (h + .5) / 24 * TAU, q = C.r0 + A[i] * C.to[h], s = (B[i] - .5) * C.w; tx[i] = b.w / 2 + Math.sin(a) * q + Math.cos(a) * s; ty[i] = b.w / 2 - Math.cos(a) * q + Math.sin(a) * s; tr[i] = 1.1; paint(i, rgb(C.hue(h))); },
     court(i, b) { const k = i % 24; inDisc(i, K.x[k], K.y[k], K.r); tr[i] = 1.1; paint(i, cBall); },
-    years(i, b) { const j = Y.bars[Y.of[i]]; tx[i] = j.x + A[i] * j.w; ty[i] = j.y + B[i] * j.h; tr[i] = 1.1; paint(i, rgb(j.c)); },
     one(i, b) {
       if (open) { const s = b.w * .96; tx[i] = b.w * .02 + D.mx[i] * s; ty[i] = b.h * .5 + (D.my[i] - D.asp / 2) * s; tr[i] = Math.max(.8, s * .002); paint(i, cOneDot); return; }
       inDisc(i, b.w / 2, b.h / 2, ONE); tr[i] = 1.1; paint(i, cOne);
@@ -54,19 +53,6 @@
     K.under = Array.from(K.hx, (u, k) => k !== K.bad && Math.abs(u - K.hx[K.bad]) < n.offsetWidth / 2 + K.r && K.hy[k] > K.hy[K.bad] - 1 + K.r && K.hy[k] < K.hy[K.bad] + K.r * 2.9 + n.offsetHeight);
   }
 
-  // ---------------------------------------------------------------- the career as bars
-  const JOBS = [[2015.5, 2017.5, 'Corporate banking relationship manager', '2015 to 2017'], [2017.5, 2023.25, 'Risk policy and governance manager', '2017 to 2023'], [2021.42, 2021.92, 'Head office secondment, data and system manager', '2021'], [2023.25, 2026.6, 'Corporate credit risk and control specialist', '2023 to 2026'], [2026.67, 2027.95, 'M.S. in data science, Wayne State', '2026 to 2027']];
-  const Y = { bars: [], of: new Uint8Array(N) };
-  function years(b) {
-    const t0 = 2015.5, t1 = 2027.95, X = t => (t - t0) / (t1 - t0) * b.w, row = b.h / JOBS.length, T = 12, el = $('#years'); el.textContent = '';
-    Y.bars = JOBS.map((j, k) => ({ x: X(j[0]), w: X(j[1]) - X(j[0]) - 3, y: row * (k + 1) - T, h: T, c: k === 4 ? TONE.years.hot : TONE.years.bar }));
-    const sum = Y.bars.reduce((s, j) => s + j.w, 0); let k = 0, acc = Y.bars[0].w; for (let i = 0; i < N; i++) { while ((i + .5) / N * sum > acc && k < 4) acc += Y.bars[++k].w; Y.of[byX[i]] = k; }
-    JOBS.forEach((j, k) => {
-      const e = document.createElement('span'), t = document.createElement('b'); t.textContent = j[2]; e.append(t, j[3]); e.style.top = Y.bars[k].y - 9 + 'px'; e.style.transform = 'translateY(-100%)'; el.append(e);
-      e.style.left = Math.max(0, Math.min(X(j[0]), b.w - e.offsetWidth)) + 'px';
-    });
-  }
-
   // ---------------------------------------------------------------- city names beside the seven big counties
   const CITY = [[0, 'Bay Area', 'r'], [1, 'Seattle', 'r'], [3, 'Los Angeles', 'r'], [2, 'New York', 'b'], [6, 'Atlanta', 'r']];
   function cities(b) {
@@ -75,7 +61,7 @@
 
   // ---------------------------------------------------------------- scenes
   const measure = el => { const q = el.getBoundingClientRect(); return { x: q.left + scrollX, y: q.top + scrollY, w: q.width, h: q.height }; };
-  const layout = { map: cities, clock, court, years };
+  const layout = { map: cities, clock, court };
   function aim(stagger) {
     if (layout[scene]) layout[scene](box);
     const snap = calm || ink >= 1 && solid();                             // hidden inside a solid shape: move there unseen
@@ -144,7 +130,6 @@
       if (found) { g.globalAlpha = ink * .8; g.strokeStyle = TONE.court.hot; g.lineWidth = 1.5; g.beginPath(); g.arc(K.x[K.bad], K.y[K.bad], K.r * 1.6, 0, TAU); g.stroke(); }
       g.globalAlpha = 1;
     }
-    if (scene === 'years') { g.globalAlpha = ink; for (const j of Y.bars) { g.fillStyle = j.c; bar(j.x, j.y, j.w, j.h, 6); } g.globalAlpha = 1; }
     if (scene === 'one' && ink > 0) { g.globalAlpha = ink; g.fillStyle = TONE.one.hot; disc(b.w / 2, b.h / 2, ONE); if (!calm && !open) { const p = (performance.now() / 2600) % 1; g.globalAlpha = ink * (1 - p) * .7; g.strokeStyle = TONE.one.hot; g.lineWidth = 1.5; g.beginPath(); g.arc(b.w / 2, b.h / 2, ONE * (1 + p * 3), 0, TAU); g.stroke(); } g.globalAlpha = 1; }
   }
   function draw() {
